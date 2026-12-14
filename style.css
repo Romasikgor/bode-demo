@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+
+body {
+    font-size: 18px;
+    color: #ccc;
+    background: red;
+}
+
+.header {
+    background: #fff;
+}
+
+.header-nav {
+    padding: 20px 0px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.header-menu {
+    flex-grow: 1;
+    display: flex;
+    gap: 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1472px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.list {
+    text-decoration: none;
+}
